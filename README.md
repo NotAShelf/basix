@@ -97,6 +97,12 @@ Generated install paths include:
   - `share/Kvantum/Basix-<slug>/Basix-<slug>.kvconfig`
   - `share/Kvantum/Basix-<slug>/Basix-<slug>.svg`
 
+> [!IMPORTANT]
+> In `themes-all`, Base24 themes whose names collide with Base16 themes use
+> `Basix-<slug>-base24` instead, including their Qt and Kvantum filenames.
+> Standalone packages and the separate Base16/Base24 collections keep their
+> existing names.
+
 These are generated from Base16/Base24 palettes and intentionally keep styling
 flat and conservative for broad compatibility.
 
